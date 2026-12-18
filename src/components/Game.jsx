@@ -1,5 +1,3 @@
-import { useState, useEffect, useRef } from 'react';
-
 export default function Game() {
     return (
         <div>Bruhogue</div>

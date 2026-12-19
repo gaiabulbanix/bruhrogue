@@ -1,4 +1,12 @@
 export default function Game() {
+    const gameMap = [
+        ["wall", "wall", "wall", "wall", "wall"],
+        ["wall", "floor", "floor", "floor", "wall"],
+        ["wall", "floor", "floor", "floor", "wall"],
+        ["wall", "floor", "floor", "floor", "wall"],
+        ["wall", "wall", "wall", "wall", "wall"]
+    ];
+
     return (
         <div>Bruhogue</div>
     );
